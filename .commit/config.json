@@ -235,5 +235,11 @@
     "list",
     "timeline",
     "birthdays"
-  ]
+  ],
+  "displayName": "Contacts",
+  "icon": "contact",
+  "healthcheck": {
+    "version": 1,
+    "stampedAt": "2026-12-08T04:55:43.966Z"
+  }
 }
